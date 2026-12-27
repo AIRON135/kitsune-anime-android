@@ -1,0 +1,15 @@
+{
+  "versionCode": 10,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/AIRON135/kitsune-anime-android/releases/download/v1.8.0/Kitsune-1.8.0.apk",
+  "sha256": "f716a44ad82fd3e4a176032b623280d144211bdaf657499e9385de30e9424d65",
+  "sizeBytes": 4530651,
+  "publishedAt": "2026-12-27",
+  "changes": [
+    "Встроенная проверка обновлений через GitHub Releases",
+    "Уведомление о новой версии и отдельный экран «Обновления»",
+    "Скачивание APK с проверкой SHA-256, версии и подписи",
+    "Установка через системный установщик с сохранением данных"
+  ],
+  "mandatory": false
+}
