@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.0",
-  "apkUrl": "https://github.com/AIRON135/kitsune-anime-android/releases/download/v1.9.0/Kitsune-1.9.0.apk",
-  "sha256": "2bc2848b64d5ee357f03448401cdfa7450bb8e369c530fac668e4e334ba62d4c",
+  "versionCode": 12,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/AIRON135/kitsune-anime-android/releases/download/v1.9.1/Kitsune-1.9.1.apk",
+  "sha256": "d4ef227b8b87196d2343ea1b3cfce0a7164cd507a03c0b83d665986488783ae0",
   "sizeBytes": 4596187,
   "publishedAt": "2026-12-28",
   "changes": [
@@ -13,7 +13,9 @@
     "Расширенный каталог Anixart с фильтрами и сортировками",
     "Импорт статусов и оценок AniList (до 80 тайтлов)",
     "Оценки учитываются в рекомендациях, трекер и подборки входят в резервную копию",
-    "Быстрые переходы на главной: календарь, подборки и поиск по кадру"
+    "Быстрые переходы на главной: календарь, подборки и поиск по кадру",
+    "Исправлена загрузка главной и каталога при медленном ответе AniLibria",
+    "Главная собирает подборки, даже если один из запросов AniLibria не ответил"
   ],
   "mandatory": false
 }
