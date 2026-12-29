@@ -1,11 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/AIRON135/kitsune-anime-android/releases/download/v1.9.3/Kitsune-1.9.3.apk",
-  "sha256": "32c134cb50286971531414dedf0fd1989b67d3b32ac86671d1499ee6243e57f6",
-  "sizeBytes": 4596187,
+  "versionCode": 15,
+  "versionName": "1.9.4",
+  "apkUrl": "https://github.com/AIRON135/kitsune-anime-android/releases/download/v1.9.4/Kitsune-1.9.4.apk",
+  "sha256": "33072dd986b39518c88d8e30b2c7519424ac1644ac46181ac7bb37449b8a1b95",
+  "sizeBytes": 4619888,
   "publishedAt": "2026-12-29",
   "changes": [
+    "APK теперь подписан также по схеме v1 (JAR) для установки на vivo/iQOO OriginOS и HONOR",
     "В «Для меня» вернулись подборки по жанрам, «Новое в ваших жанрах» и «Ещё рекомендации»",
     "Полки по жанрам строятся приоритетно и больше не пропадают за каруселью рекомендаций",
     "Для двух сильнейших жанров загружается больше тайтлов, чтобы хватило и на hero, и на полки",
